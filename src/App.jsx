@@ -81,7 +81,7 @@ function App() {
       <header className="header">
         <div className="container nav-wrap">
           <a href="#home" className="brand" aria-label="Divine Packers and Movers home" onClick={closeMenu}>
-            <span className="brand-mark"><PackageCheck size={25}/></span>
+            <img className="brand-logo" src="/logo.png" alt="Divine Packers and Movers logo" />
             <span className="brand-copy"><strong>DIVINE <em>PACKERS & MOVERS</em></strong><small>RELOCATION SERVICES</small></span>
           </a>
           <button className="menu-toggle" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle navigation">
@@ -118,7 +118,7 @@ function App() {
             </div>
             <div className="hero-visual">
               <div className="hero-image-frame">
-                <img src="https://images.unsplash.com/photo-1600518464441-9306b6e4a1c2?auto=format&fit=crop&w=1100&q=85" alt="Moving boxes prepared for relocation" />
+                <img src="/moving-hero.png" alt="Moving boxes prepared for relocation" />
               </div>
               <div className="floating-note">
                 <span className="note-icon"><Truck size={22}/></span>
@@ -162,7 +162,7 @@ function App() {
         <section className="about-section" id="about">
           <div className="container about-grid">
             <div className="about-visual">
-              <img src="https://images.unsplash.com/photo-1600518464441-9306b6e4a1c2?auto=format&fit=crop&w=1000&q=85" onError={(e) => { e.currentTarget.src = "https://images.unsplash.com/photo-1600518464441-9306b6e4a1c2?auto=format&fit=crop&w=1000&q=85"; }} alt="Packed moving boxes ready to be transported" />
+              <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=85" onError={(e) => { e.currentTarget.src = "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=85"; }} alt="Packed moving boxes ready to be transported" />
               <div className="about-caption"><ShieldCheck size={22}/><span><strong>Care in every step</strong><small>From pickup to delivery</small></span></div>
             </div>
             <div className="about-copy">
@@ -245,8 +245,8 @@ function App() {
       <footer className="footer">
         <div className="container footer-main">
           <div className="footer-brand">
-            <a href="#home" className="brand brand-footer"><span className="brand-mark"><PackageCheck size={25}/></span><span className="brand-copy"><strong>DIVINE <em>PACKERS & MOVERS</em></strong><small>RELOCATION SERVICES</small></span></a>
-            <p>Moving support for homes, offices and vehicles in Hastinapuram, Hyderabad and nearby areas.</p>
+            <a href="#home" className="brand brand-footer"><img className="brand-logo" src="/logo.png" alt="Divine Packers and Movers logo" /><span className="brand-copy"><strong>DIVINE <em>PACKERS & MOVERS</em></strong><small>RELOCATION SERVICES</small></span></a>
+            <p>Packing and moving support for homes, offices and vehicles, based in Hastinapuram, Hyderabad.</p>
           </div>
           <div><h4>Quick Links</h4><a href="#home">Home</a><a href="#services">Our Services</a><a href="#about">Why Divine</a><a href="#contact">Get a Quote</a></div>
           <div><h4>Our Services</h4><a href="#services">House Shifting</a><a href="#services">Office Relocation</a><a href="#services">Vehicle Transport</a><a href="#services">Loading & Unloading</a></div>
