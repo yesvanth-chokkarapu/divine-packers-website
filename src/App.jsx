@@ -73,7 +73,7 @@ function App() {
     <>
       <div className="topbar">
         <div className="container topbar-inner">
-          <span><MapPin size={14}/> Serving Hastinapuram, Hyderabad and nearby areas</span>
+          <span><MapPin size={14}/> Based in Hyderabad | Serving Customers Across India</span>
           <a href={`tel:${PHONE}`}><Phone size={14}/> {PHONE}</a>
         </div>
       </div>
@@ -106,7 +106,7 @@ function App() {
             <div className="hero-copy">
               <div className="eyebrow light"><span></span> YOUR MOVE, OUR CARE</div>
               <h1>Moving to a new place? <span>Leave the moving to us.</span></h1>
-              <p className="hero-lead">From household shifting to office relocation, Divine Packers and Movers helps make your move simpler with careful handling and dependable support.</p>
+              <p className="hero-lead">From household shifting and office relocation to vehicle transport, Divine Packers and Movers provides moving support from Hyderabad to destinations across India.</p>
               <div className="hero-actions">
                 <a className="btn btn-teal" href="#contact">Get a Free Quote <ArrowUpRight size={18}/></a>
                 <a className="btn btn-outline-light" href={`https://wa.me/${WHATSAPP}?text=${encodeURIComponent("Hello Divine Packers and Movers, I need a moving quote.")}`} target="_blank" rel="noreferrer"><MessageCircle size={18}/> WhatsApp Us</a>
@@ -128,7 +128,7 @@ function App() {
             </div>
           </div>
           <div className="hero-bottom container">
-            <span>LOCAL KNOW-HOW</span><i></i><span>CAREFUL HANDLING</span><i></i><span>PERSONAL SUPPORT</span>
+            <span>ALL-INDIA SERVICE</span><i></i><span>CAREFUL HANDLING</span><i></i><span>PERSONAL SUPPORT</span>
           </div>
         </section>
 
@@ -168,7 +168,7 @@ function App() {
             <div className="about-copy">
               <span className="section-kicker">WHY DIVINE PACKERS</span>
               <h2>A smoother move starts with <span>the right support.</span></h2>
-              <p className="body-copy">Moving can feel like a big task. Divine Packers and Movers is here to help you organise the details, choose the service you need and plan your move from one place to another.</p>
+              <p className="body-copy">Whether you're moving within Hyderabad or to another city in India, Divine Packers and Movers helps you organise your relocation requirements and plan your move.</p>
               <div className="benefit-list">
                 <div><span><Check size={16}/></span><p><strong>Service that fits your move</strong><small>Support for home, office and vehicle relocation needs.</small></p></div>
                 <div><span><Check size={16}/></span><p><strong>Clear communication</strong><small>Discuss your requirements and moving schedule with us.</small></p></div>
@@ -246,7 +246,7 @@ function App() {
         <div className="container footer-main">
           <div className="footer-brand">
             <a href="#home" className="brand brand-footer"><img className="brand-logo" src="/logo.png" alt="Divine Packers and Movers logo" /><span className="brand-copy"><strong>DIVINE <em>PACKERS & MOVERS</em></strong><small>RELOCATION SERVICES</small></span></a>
-            <p>Packing and moving support for homes, offices and vehicles, based in Hastinapuram, Hyderabad.</p>
+            <p>House shifting, office relocation and vehicle transport services across India. Based in Hyderabad, Telangana.</p>
           </div>
           <div><h4>Quick Links</h4><a href="#home">Home</a><a href="#services">Our Services</a><a href="#about">Why Divine</a><a href="#contact">Get a Quote</a></div>
           <div><h4>Our Services</h4><a href="#services">House Shifting</a><a href="#services">Office Relocation</a><a href="#services">Vehicle Transport</a><a href="#services">Loading & Unloading</a></div>
