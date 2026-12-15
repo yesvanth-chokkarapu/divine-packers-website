@@ -162,8 +162,8 @@ function App() {
         <section className="about-section" id="about">
           <div className="container about-grid">
             <div className="about-visual">
-              <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=85" onError={(e) => { e.currentTarget.src = "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=85"; }} alt="Packed moving boxes ready to be transported" />
-              <div className="about-caption"><ShieldCheck size={22}/><span><strong>Care in every step</strong><small>From pickup to delivery</small></span></div>
+             <img src="/about-moving.jpeg" alt="Packed moving boxes ready to be transported"/>
+            <div className="about-caption"><ShieldCheck size={22}/><span><strong>Care in every step</strong><small>From pickup to delivery</small></span></div>
             </div>
             <div className="about-copy">
               <span className="section-kicker">WHY DIVINE PACKERS</span>
