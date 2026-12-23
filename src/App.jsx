@@ -133,11 +133,20 @@ function App() {
         </section>
 
         <section className="intro-strip">
-          <div className="container intro-inner">
-            <div><span className="section-kicker">A BETTER MOVING EXPERIENCE</span><h2>Every move matters. <span>Every item deserves care.</span></h2></div>
-            <p>Whether you're moving your home, workplace or vehicle, tell us what you need. We’ll help you understand the next steps.</p>
-          </div>
-        </section>
+  <div className="container intro-inner">
+    <div>
+      <span className="section-kicker">A BETTER MOVING EXPERIENCE</span>
+      <h2>Every move matters. <span>Every item deserves care.</span></h2>
+    </div>
+    <p>
+      Whether you're moving your home, workplace or vehicle, tell us what you need.
+      We’ll help you understand the next steps. Looking for local services?
+      <a href="/packers-and-movers-in-hastinapuram/">
+        Packers and Movers in Hastinapuram
+      </a>.
+    </p>
+  </div>
+</section>
 
         <section className="section services-section" id="services">
           <div className="container">
