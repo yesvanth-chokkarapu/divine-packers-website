@@ -141,9 +141,12 @@ function App() {
     <p>
       Whether you're moving your home, workplace or vehicle, tell us what you need.
       We’ll help you understand the next steps. Looking for local services?
-      <a href="/packers-and-movers-in-hastinapuram/">
-        Packers and Movers in Hastinapuram
-      </a>.
+      <a
+  href="/packers-and-movers-in-hastinapuram/"
+  style={{ color: "#0d9488", fontWeight: "700", textDecoration: "underline" }}
+>
+  Packers and Movers in Hastinapuram
+</a>
     </p>
   </div>
 </section>
