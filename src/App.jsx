@@ -81,7 +81,7 @@ function App() {
       <header className="header">
         <div className="container nav-wrap">
           <a href="#home" className="brand" aria-label="Divine Packers and Movers home" onClick={closeMenu}>
-            <img className="brand-logo" src="/logo.png" alt="Divine Packers and Movers logo" />
+            <img className="brand-logo" src="/logo.png" alt="Divine Packers and Movers Hyderabad logo" />
             <span className="brand-copy"><strong>DIVINE <em>PACKERS & MOVERS</em></strong><small>RELOCATION SERVICES</small></span>
           </a>
           <button className="menu-toggle" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle navigation">
@@ -118,7 +118,7 @@ function App() {
             </div>
             <div className="hero-visual">
               <div className="hero-image-frame">
-                <img src="/moving-hero.png" alt="Moving boxes prepared for relocation" />
+                <img src="/moving-hero.png" alt="Household packing and moving services by Divine Packers and Movers in Hyderabad" />
               </div>
               <div className="floating-note">
                 <span className="note-icon"><Truck size={22}/></span>
@@ -162,7 +162,7 @@ function App() {
         <section className="about-section" id="about">
           <div className="container about-grid">
             <div className="about-visual">
-             <img src="/about-moving.jpeg" alt="Packed moving boxes ready to be transported"/>
+             <img src="/about-moving.jpeg" alt="Professional packing services for home shifting in Hyderabad"/>
             <div className="about-caption"><ShieldCheck size={22}/><span><strong>Care in every step</strong><small>From pickup to delivery</small></span></div>
             </div>
             <div className="about-copy">
@@ -245,7 +245,7 @@ function App() {
       <footer className="footer">
         <div className="container footer-main">
           <div className="footer-brand">
-            <a href="#home" className="brand brand-footer"><img className="brand-logo" src="/logo.png" alt="Divine Packers and Movers logo" /><span className="brand-copy"><strong>DIVINE <em>PACKERS & MOVERS</em></strong><small>RELOCATION SERVICES</small></span></a>
+            <a href="#home" className="brand brand-footer"><img className="brand-logo" src="/logo.png" alt="Divine Packers and Movers Hyderabad logo" /><span className="brand-copy"><strong>DIVINE <em>PACKERS & MOVERS</em></strong><small>RELOCATION SERVICES</small></span></a>
             <p>House shifting, office relocation and vehicle transport services across India. Based in Hyderabad, Telangana.</p>
           </div>
           <div>
