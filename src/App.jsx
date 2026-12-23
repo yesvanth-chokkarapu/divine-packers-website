@@ -248,7 +248,14 @@ function App() {
             <a href="#home" className="brand brand-footer"><img className="brand-logo" src="/logo.png" alt="Divine Packers and Movers logo" /><span className="brand-copy"><strong>DIVINE <em>PACKERS & MOVERS</em></strong><small>RELOCATION SERVICES</small></span></a>
             <p>House shifting, office relocation and vehicle transport services across India. Based in Hyderabad, Telangana.</p>
           </div>
-          <div><h4>Quick Links</h4><a href="#home">Home</a><a href="#services">Our Services</a><a href="#about">Why Divine</a><a href="#contact">Get a Quote</a></div>
+          <div>
+  <h4>Quick Links</h4>
+  <a href="#home">Home</a>
+  <a href="#services">Our Services</a>
+  <a href="#about">Why Divine</a>
+  <a href="#contact">Get a Quote</a>
+  <a href="/packers-and-movers-in-hastinapuram/">Packers and Movers in Hastinapuram</a>
+</div>
           <div><h4>Our Services</h4><a href="#services">House Shifting</a><a href="#services">Office Relocation</a><a href="#services">Vehicle Transport</a><a href="#services">Loading & Unloading</a></div>
           <div><h4>Contact</h4><a href={`tel:${PHONE}`}>+91 {PHONE}</a><a href={waLink} target="_blank" rel="noreferrer">WhatsApp Us</a><span>Hastinapuram, Hyderabad</span></div>
         </div>
